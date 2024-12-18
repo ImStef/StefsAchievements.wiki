@@ -24,3 +24,15 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Araha: Curse of Yieun Island
 🏆 [Very Hard Difficulty](https://youtu.be/pE_9TUWEHEA)
+
+***
+
+# B
+
+### Bear Haven Nights
+🏆 [Nights 1-7](https://youtu.be/HGNVukUcPEk)
+
+### Bloodhound: First Day in Hell
+🏆 [Hard Difficulty}(https://youtu.be/6C0-NRxBtpY)
+
+***
