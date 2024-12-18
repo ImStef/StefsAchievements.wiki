@@ -40,6 +40,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ***
 
+# C
+
 ### Call of Duty: Black Ops 6
 🏆 [Liberty Falls Main Quest (Solo)](https://youtu.be/9eFugjoFTic)
 
