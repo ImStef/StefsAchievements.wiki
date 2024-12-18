@@ -117,3 +117,67 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 🏆 [Violence Boss Fight, No Damage](https://youtu.be/0quv5OQC03o)
 
 🏆 [Exposure Boss Fight, No Damage](https://youtu.be/MacyYt8cDd0)
+
+***
+
+# H
+
+### Hollow Cocoon
+🏆 [Final Boss (Nightmare Difficulty)](https://youtu.be/DaebRN_O9bM)
+
+***
+
+# I
+
+### Ikai
+🏆 All Achievements Playthrough
+
+***
+
+# J
+
+***
+
+# K
+
+### Kannagi Usagi
+🏆 [All Boss Fights](https://youtu.be/PaAxqwX2zEE)
+
+### Killing Floor 2
+🏆 [Castle Volter (Hell on Earth Difficulty / Solo)](https://youtu.be/Ubzq89dTcmA)
+
+### Killzone
+🏆 [Hard Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JISmty645fMFRPnqjUR_rQ9P) `11/11 Chapters`
+
+***
+
+# L
+
+### Lunch Lady
+🏆 [Insane Difficulty (Solo)](https://youtu.be/bkTwhGlkiao)
+
+***
+
+# M
+
+### Malum
+🏆 [The Magoroku Challenge (All maps back to back on Insane difficulty, with no resets/deaths)](https://youtu.be/7B7cQ9UYMUk)
+
+### My Friendly Neighborhood
+🏆🥊 [Unfriendly Difficulty (S+ Rank / No Cheats / NG)](https://youtu.be/354XnWAL8hE)
+
+### MyPOPGOES
+🏆 [Days 1-5 (Normal Ending)](https://youtu.be/a-Sqy468fbc)
+
+***
+
+# N
+
+### Ninja Gaiden Sigma 2
+🏆 [Master Ninja Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JITjEVGTyKCFjzlLzkHlxxwY) `17/17 Chapters`
+
+🏆 [Tag Missions](https://www.youtube.com/playlist?list=PL378Brck2JIQsWps8roVu772oLlWYGFAj)
+
+***
+
+HEAVY WIP
