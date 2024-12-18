@@ -23,7 +23,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # A
 
 ### Alone in the Dark (2024)
-🏆 [No Heal + 1hr 25min Speedrun](https://youtu.be/kmbL4iZI3Y0)
+🏆🥊 [No Heal + 1hr 25min Speedrun](https://youtu.be/kmbL4iZI3Y0)
 
 ### Araha: Curse of Yieun Island
 🏆 [Very Hard Difficulty](https://youtu.be/pE_9TUWEHEA)
@@ -43,7 +43,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # C
 
 ### Call of Duty: Black Ops 6
-🏆 [Liberty Falls Main Quest (Solo)](https://youtu.be/9eFugjoFTic)
+🏆🥊 [Liberty Falls Main Quest (Solo)](https://youtu.be/9eFugjoFTic)
 
 ### Call of Duty: Modern Warfare III (2023)
 🏆 [Deep Cover 90 Sec. Speedrun](https://youtu.be/mgLL3g8Pvcs)
@@ -71,7 +71,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 🏆🥊 [Hard Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JIRdmj-JpS2RE1AVkKQPVPON) `5/5 Chapters`
 
 ### Dr. Milo's Revenge
-🏆 [11 Min. Speedrun](url=https://youtu.be/7bgw4m5KqD4)
+🏆 [11 Min. Speedrun](https://youtu.be/7bgw4m5KqD4)
 
 ***
 
@@ -80,3 +80,40 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ***
 
 # F
+
+### Fear The Spotlight
+🏆 [No Damage + All Collectibles](https://youtu.be/iL7vnVQ9u_U)
+
+### Five Laps at Freddy's
+🥊 [1st Place in all Races (Demo)](https://youtu.be/F-I_K3LU75s)
+
+### Five Nights at Freddy's: Help Wanted 2
+🏆 [All Mini-Games (Flat Mode)](https://www.youtube.com/playlist?list=PL378Brck2JISW3LZ3xzu9Z4OXO7SUBcCr) `7/7 Categories`
+
+### Five Nights at Freddy's: Into the Pit
+🏆🥊 [3-Star Ending (Nightmare Difficulty, No Flashlight, Deathless)](https://youtu.be/lOCNICk_TFA)
+
+### Forgive Me Father 2
+🏆🥊 [Expert Difficulty, NG Playthrough](https://www.youtube.com/playlist?list=PL378Brck2JIT8keGxkrETyolz4GciyLov) `2/? Levels`
+
+***
+
+# G
+
+### Gex 64: Enter the Gecko
+🏆 [All Bosses (No Damage)](https://youtu.be/rQmgLre-678)
+
+### Grounded
+🏆 [All Endgame Bosses](https://www.youtube.com/playlist?list=PL378Brck2JIT5ofwLg4EcPdYp56IILW3i) `5/5 Bosses`
+
+### Gunfire Reborn
+🏆 [Nightmare Difficulty 30 Min. Speedrun](https://youtu.be/xuSQIz_Q3Jo)
+
+🏆 [Endless Difficulty (Back-to-Back)](https://youtu.be/NFQQbiXaPUE)
+
+### GYLT
+🏆 [Full Pacifist Playthrough](https://youtu.be/RBaSbRxAoZs)
+
+🏆 [Violence Boss Fight, No Damage](https://youtu.be/0quv5OQC03o)
+
+🏆 [Exposure Boss Fight, No Damage](https://youtu.be/MacyYt8cDd0)
