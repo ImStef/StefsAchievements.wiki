@@ -22,6 +22,9 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 # A
 
+### Alone in the Dark (2024)
+🏆 [No Heal + 1hr 25min Speedrun](https://youtu.be/kmbL4iZI3Y0)
+
 ### Araha: Curse of Yieun Island
 🏆 [Very Hard Difficulty](https://youtu.be/pE_9TUWEHEA)
 
@@ -33,6 +36,19 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 🏆 [Nights 1-7](https://youtu.be/HGNVukUcPEk)
 
 ### Bloodhound: First Day in Hell
-🏆 [Hard Difficulty}(https://youtu.be/6C0-NRxBtpY)
+🏆 [Hard Difficulty](https://youtu.be/6C0-NRxBtpY)
 
 ***
+
+### Call of Duty: Black Ops 6
+🏆 [Liberty Falls Main Quest (Solo)](https://youtu.be/9eFugjoFTic)
+
+### Call of Duty: Modern Warfare III (2023)
+🏆 [Deep Cover 90 Sec. Speedrun](https://youtu.be/mgLL3g8Pvcs)
+
+### Crow Country
+🏆🥊 [S Rank (All 15 secrets, all 4 optional bosses, no bonus weapons)](https://youtu.be/PjP3qhfHprc)
+
+***
+
+HEAVY WIP
