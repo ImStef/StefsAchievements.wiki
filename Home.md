@@ -53,4 +53,30 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ***
 
-HEAVY WIP
+# D
+
+### Dead Beacon
+🏆 [200+ Points in the Shooting Gallery](https://youtu.be/Bqna7b-20zg)
+
+### Deadshot
+🏆 [Full Demo Playthrough (Apocalypse Difficulty)](https://youtu.be/lOqdcmirAoQ)
+
+### Dead Space (2008)
+🏆 [Impossible Difficulty](PL378Brck2JIRMACBHBpiyG_y5XUk6bBZ4) `12/12 Chapters`
+
+### Deep Rock Galactic
+🏆 [Hazard 5 (No Downs, No Resupplies)](https://youtu.be/vrOjHeZRoSA)
+
+### Dementium II HD
+🏆🥊 [Hard Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JIRdmj-JpS2RE1AVkKQPVPON) `5/5 Chapters`
+
+### Dr. Milo's Revenge
+🏆 [11 Min. Speedrun](url=https://youtu.be/7bgw4m5KqD4)
+
+***
+
+# E
+
+***
+
+# F
