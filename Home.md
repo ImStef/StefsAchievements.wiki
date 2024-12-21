@@ -15,6 +15,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 🏆 [10,000+ Score in Survival Mode](https://youtu.be/hlC6q1FGd4c)
 
+&nbsp;
+
 ### 123 Slaughter Me Street 2
 🏆 [Lights Out Mode (Night 10)](https://youtu.be/RxonN4OWCUw)
 
@@ -24,6 +26,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Alone in the Dark (2024)
 🏆🥊 [No Heal + 1hr 25min Speedrun](https://youtu.be/kmbL4iZI3Y0)
+
+&nbsp;
 
 ### Araha: Curse of Yieun Island
 🏆 [Very Hard Difficulty](https://youtu.be/pE_9TUWEHEA)
@@ -35,6 +39,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Bear Haven Nights
 🏆 [Nights 1-7](https://youtu.be/HGNVukUcPEk)
 
+&nbsp;
+
 ### Bloodhound: First Day in Hell
 🏆 [Hard Difficulty](https://youtu.be/6C0-NRxBtpY)
 
@@ -45,8 +51,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Call of Duty: Black Ops 6
 🏆🥊 [Liberty Falls Main Quest (Solo)](https://youtu.be/9eFugjoFTic)
 
+&nbsp;
+
 ### Call of Duty: Modern Warfare III (2023)
 🏆 [Deep Cover 90 Sec. Speedrun](https://youtu.be/mgLL3g8Pvcs)
+
+&nbsp;
 
 ### Crow Country
 🏆🥊 [S Rank (All 15 secrets, all 4 optional bosses, no bonus weapons)](https://youtu.be/PjP3qhfHprc)
@@ -58,17 +68,27 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Dead Beacon
 🏆 [200+ Points in the Shooting Gallery](https://youtu.be/Bqna7b-20zg)
 
+&nbsp;
+
 ### Deadshot
 🏆 [Full Demo Playthrough (Apocalypse Difficulty)](https://youtu.be/lOqdcmirAoQ)
+
+&nbsp;
 
 ### Dead Space (2008)
 🏆 [Impossible Difficulty](PL378Brck2JIRMACBHBpiyG_y5XUk6bBZ4) `12/12 Chapters`
 
+&nbsp;
+
 ### Deep Rock Galactic
 🏆 [Hazard 5 (No Downs, No Resupplies)](https://youtu.be/vrOjHeZRoSA)
 
+&nbsp;
+
 ### Dementium II HD
 🏆🥊 [Hard Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JIRdmj-JpS2RE1AVkKQPVPON) `5/5 Chapters`
+
+&nbsp;
 
 ### Dr. Milo's Revenge
 🏆 [11 Min. Speedrun](https://youtu.be/7bgw4m5KqD4)
@@ -84,14 +104,22 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Fear The Spotlight
 🏆 [No Damage + All Collectibles](https://youtu.be/iL7vnVQ9u_U)
 
+&nbsp;
+
 ### Five Laps at Freddy's
 🥊 [1st Place in all Races (Demo)](https://youtu.be/F-I_K3LU75s)
+
+&nbsp;
 
 ### Five Nights at Freddy's: Help Wanted 2
 🏆 [All Mini-Games (Flat Mode)](https://www.youtube.com/playlist?list=PL378Brck2JISW3LZ3xzu9Z4OXO7SUBcCr) `7/7 Categories`
 
+&nbsp;
+
 ### Five Nights at Freddy's: Into the Pit
 🏆🥊 [3-Star Ending (Nightmare Difficulty, No Flashlight, Deathless)](https://youtu.be/lOCNICk_TFA)
+
+&nbsp;
 
 ### Forgive Me Father 2
 🏆🥊 [Expert Difficulty, NG Playthrough](https://www.youtube.com/playlist?list=PL378Brck2JIT8keGxkrETyolz4GciyLov) `2/? Levels`
@@ -103,13 +131,19 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Gex 64: Enter the Gecko
 🏆 [All Bosses (No Damage)](https://youtu.be/rQmgLre-678)
 
+&nbsp;
+
 ### Grounded
 🏆 [All Endgame Bosses](https://www.youtube.com/playlist?list=PL378Brck2JIT5ofwLg4EcPdYp56IILW3i) `5/5 Bosses`
+
+&nbsp;
 
 ### Gunfire Reborn
 🏆 [Nightmare Difficulty 30 Min. Speedrun](https://youtu.be/xuSQIz_Q3Jo)
 
 🏆 [Endless Difficulty (Back-to-Back)](https://youtu.be/NFQQbiXaPUE)
+
+&nbsp;
 
 ### GYLT
 🏆 [Full Pacifist Playthrough](https://youtu.be/RBaSbRxAoZs)
@@ -143,8 +177,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Kannagi Usagi
 🏆 [All Boss Fights](https://youtu.be/PaAxqwX2zEE)
 
+&nbsp;
+
 ### Killing Floor 2
 🏆 [Castle Volter (Hell on Earth Difficulty / Solo)](https://youtu.be/Ubzq89dTcmA)
+
+&nbsp;
 
 ### Killzone
 🏆 [Hard Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JISmty645fMFRPnqjUR_rQ9P) `11/11 Chapters`
@@ -163,8 +201,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Malum
 🏆 [The Magoroku Challenge (All maps back to back on Insane difficulty, with no resets/deaths)](https://youtu.be/7B7cQ9UYMUk)
 
+&nbsp;
+
 ### My Friendly Neighborhood
 🏆🥊 [Unfriendly Difficulty (S+ Rank / No Cheats / NG)](https://youtu.be/354XnWAL8hE)
+
+&nbsp;
 
 ### MyPOPGOES
 🏆 [Days 1-5 (Normal Ending)](https://youtu.be/a-Sqy468fbc)
