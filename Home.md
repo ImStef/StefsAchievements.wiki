@@ -222,4 +222,23 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ***
 
-HEAVY WIP
+# O
+
+***
+
+# P
+
+### Payday 3
+🥊 [Dirty Ice (Overkill Difficulty / Solo / Stealth)](https://youtu.be/zMAtqAH5EEU)
+
+🥊 [No Rest For The Wicked (Overkill Difficulty / Solo / Stealth / All Loot)](https://youtu.be/hHfmaKDnj2s)
+
+🏆🥊 [Rock the Cradle (Overkill Difficulty / Solo / Stealth)](https://youtu.be/gfx-7UZS-_w)
+
+🏆 [Dirty Ice 2 Min. Speedrun](https://youtu.be/Pvsr8bA-aeA)
+
+&nbsp;
+
+### Powerwash Simulator
+
+🏆 [5 Gold Medals in Challenge Mode](https://www.youtube.com/playlist?list=PL378Brck2JISy5xg5nTrBwxZNpzAmS5Kx)
