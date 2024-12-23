@@ -263,7 +263,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # S
 
 ### Scooby-Doo and the Cyber Chase
-🏆 [Arctic Circle 2 (All Scooby Snacks](https://youtu.be/Y4D4u7Mym5s)
+🏆 [Arctic Circle 2 (All Scooby Snacks)](https://youtu.be/Y4D4u7Mym5s)
 
 &nbsp;
 
