@@ -240,5 +240,115 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 &nbsp;
 
 ### Powerwash Simulator
-
 🏆 [5 Gold Medals in Challenge Mode](https://www.youtube.com/playlist?list=PL378Brck2JISy5xg5nTrBwxZNpzAmS5Kx)
+
+***
+
+# Q
+
+***
+
+# R
+
+### Resident Evil 7
+🏆 [Ethan Must Die](https://youtu.be/-d1XfucP99s)
+
+&nbsp;
+
+### Rise of the Triad (2013)
+🏆 [Ludicrous Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JIROAjnfOUQ1c_o2FeFVFAcu) `5/5 Episodes`
+
+***
+
+# S
+
+### Scooby-Doo and the Cyber Chase
+🏆 [Arctic Circle 2 (All Scooby Snacks](https://youtu.be/Y4D4u7Mym5s)
+
+&nbsp;
+
+### Shelley Manor
+🏆 [All Achievements Playthrough](https://youtu.be/eT8XOOP1FcE)
+
+&nbsp;
+
+### Silent Hill: Downpour
+🏆 [Pacifist Playthrough](https://youtu.be/g_TmbpfV8xM)
+
+🏆 [HARD Combat / HARD Puzzle Difficulty](https://youtu.be/aNqUk9Iwuhs)
+
+&nbsp;
+
+### Silent Hill: Origins
+🏆🥊 [57 Min. Speedrun (No Tracksuit, No Saves, No Map)](https://youtu.be/DZ5VCyK_j-0)
+
+🏆 [All Bosses (No Damage)](https://youtu.be/vsPjLeecMtI)
+
+***
+
+# T
+
+### The Greatest Penguin Heist of All Time
+🏆 [Research Station 35 Sec. Speedrun](https://youtu.be/FCxYsgfG7nw)
+
+&nbsp;
+
+### The Joy of Creation
+🏆 [Full Demo Playthrough](https://youtu.be/Gpy8ZeSXSeQ)
+
+&nbsp;
+
+### The Nameless
+🏆 [All Achievements Playthrough](https://youtu.be/PVn-4c5S3p4)
+
+&nbsp;
+
+### The Obscura Experiment
+🏆 [Dark Matter Difficulty + All Collectibles](https://youtu.be/9cCB2pIg6ic)
+
+&nbsp;
+
+### Tomb Raider (2013)
+🏆 [LV 60 + Shopaholic Achievements](https://youtu.be/qwyLU_gXqDs)
+
+***
+
+# U
+
+Unforgiving: A Northern Hymn
+🏆 [No Death Playthrough](https://youtu.be/0yfBVmTk9F4)
+
+***
+
+# V
+
+***
+
+# W
+
+### Wanted: Dead
+🏆 [Japanese Hard Mode (Pre-Patch)](https://www.youtube.com/playlist?list=PL378Brck2JISm9Sp3uetCpORMR78yUAKY) `5/5 Chapters`
+
+🏆 [Ramen World Legend (Pre-Patch)](https://youtu.be/0unqga7ZSas)
+
+&nbsp;
+
+### White Day 2: The Flower That Tells Lies
+🏆🥊 Hard Difficulty `3/3 Stories`
+
+&nbsp;
+
+### Wolfenstein: The Old Blood
+🏆🥊 [Challenge Maps (Ubergold Rating)](https://www.youtube.com/playlist?list=PL378Brck2JIRTgBsodtbO0hOO7nWBEor1) `10/10 Maps`
+
+***
+
+# X
+
+***
+
+# Y
+
+***
+
+# Z
