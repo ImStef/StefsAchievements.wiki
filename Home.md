@@ -218,7 +218,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### Ninja Gaiden Sigma 2
 🏆 [Master Ninja Difficulty](https://www.youtube.com/playlist?list=PL378Brck2JITjEVGTyKCFjzlLzkHlxxwY) `17/17 Chapters`
 
-🏆 [Tag Missions](https://www.youtube.com/playlist?list=PL378Brck2JIQsWps8roVu772oLlWYGFAj)
+🏆 [Tag Missions](https://www.youtube.com/playlist?list=PL378Brck2JIQsWps8roVu772oLlWYGFAj) `Mentor, Ultimate Ninja + Master Ninja Missions`
 
 ***
 
