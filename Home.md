@@ -240,7 +240,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 &nbsp;
 
 ### Powerwash Simulator
-🏆 [5 Gold Medals in Challenge Mode](https://www.youtube.com/playlist?list=PL378Brck2JISy5xg5nTrBwxZNpzAmS5Kx)
+🏆 [5 Gold Medals in Challenge Mode](https://www.youtube.com/playlist?list=PL378Brck2JISy5xg5nTrBwxZNpzAmS5Kx) `5/5 Maps`
 
 ***
 
