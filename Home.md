@@ -20,6 +20,11 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### 123 Slaughter Me Street 2
 🏆 [Lights Out Mode (Night 10)](https://youtu.be/RxonN4OWCUw)
 
+&nbsp;
+
+### 20 Minutes Till Dawn
+🏆 ["Reckless" Achievement (Use Abby + Grenade Launcher and only use her random fire to attack)](https://youtu.be/i1haMp4LCxY)
+
 ***
 
 # A
