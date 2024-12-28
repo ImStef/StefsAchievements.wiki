@@ -5,6 +5,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 * 🏆 = Achievement
 * 🥊 = Challenge
 * 🏆🥊 = Both. The Achievement is either not related, or semi-related to the challenge in the video
+* `Code` = Playlist + progress tracker
 
 ##
 
@@ -300,6 +301,11 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### The Joy of Creation
 🏆 [Full Demo Playthrough](https://youtu.be/Gpy8ZeSXSeQ)
+
+&nbsp;
+
+### The Last of Us
+🏆🥊 Grounded Difficulty `2/12 Chapters`
 
 &nbsp;
 
