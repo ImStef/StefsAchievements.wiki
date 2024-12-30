@@ -304,11 +304,6 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 &nbsp;
 
-### The Last of Us
-🏆🥊 Grounded Difficulty `2/12 Chapters`
-
-&nbsp;
-
 ### The Nameless
 🏆 [All Achievements Playthrough](https://youtu.be/PVn-4c5S3p4)
 
