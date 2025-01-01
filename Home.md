@@ -170,7 +170,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # I
 
 ### Ikai
-🏆 All Achievements Playthrough
+🏆 [All Achievements Playthrough](https://youtu.be/D5IZyGZYUlQ)
 
 ***
 
