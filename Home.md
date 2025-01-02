@@ -35,6 +35,11 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 &nbsp;
 
+### Another Crab's Treasure
+🏆 [All Boss Fights](https://youtu.be/kSFtIaF_Duc)
+
+&nbsp;
+
 ### Araha: Curse of Yieun Island
 🏆 [Very Hard Difficulty](https://youtu.be/pE_9TUWEHEA)
 
