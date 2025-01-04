@@ -319,6 +319,9 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 &nbsp;
 
+### TitanFall 2
+🏆 ["...Becomes the Master" (Top 3 on the practice range leaderboard)](https://youtu.be/Ox9XVXWfUbg)
+
 ### Tomb Raider (2013)
 🏆 [LV 60 + Shopaholic Achievements](https://youtu.be/qwyLU_gXqDs)
 
