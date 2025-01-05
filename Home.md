@@ -322,6 +322,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 ### TitanFall 2
 🏆 ["...Becomes the Master" (Top 3 on the practice range leaderboard)](https://youtu.be/Ox9XVXWfUbg)
 
+🏆 Master Difficulty `4/9 Missions`
+
 &nbsp;
 
 ### Tomb Raider (2013)
