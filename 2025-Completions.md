@@ -1,4 +1,5 @@
-|   |   |   |   |   |   |
-|:--|:--|:--|:--|:--|:--|
-ⓘ|Game|Diff.|Time|Rating|Notes
-?|Test Game|5/10|20 hours|7/10|These notes are a test for this page.
+|   |   |   |   |   |   |   |
+|:--|:--|:--|:--|:--|:--|:--|
+#|ⓘ|Game|Diff.|Time|Rating|Notes
+1.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|TitanFall 2|4/10|13.7 hours|9/10|BT best boy.
+
