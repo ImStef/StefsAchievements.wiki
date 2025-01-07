@@ -1,4 +1,3 @@
-### Completions
 |   |   |   |   |   |   |   |
 |:--|:--|:--|:--|:--|:--|:--|
 #|ⓘ|Game|Diff.|Time|Rating|Notes
