@@ -10,4 +10,4 @@ Diff.|Explanation|Personal Example
 7/10|Requires skill and dedication. Death/failure will happen fairly often and achievements will test you.|Sekiro
 8/10|Requires a lot of skill and dedication.|Ninja Gaiden, Back 4 Blood
 9/10|Extremely difficult. You'll need to master the game to earn the achievements.|No game has deserved this rating yet.
-10/10|Next to impossible.|No game has deserved this rating yet.
+10/10|Next to impossible.|Crypt of the Necrodancer
