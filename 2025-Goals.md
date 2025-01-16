@@ -4,3 +4,11 @@ In no particular order:
 * Call of Juarez: Gunslinger
 * Wolfenstein 2
 * Cuphead
+* Shadows of the Damned
+* Lollipop Chainsaw
+* Sorry, We're Closed
+* Tormented Souls
+* Redo Dark Souls 1
+* Redo Dark Souls 2
+* Redo Dead Space 2
+* Redo Mirror's Edge
