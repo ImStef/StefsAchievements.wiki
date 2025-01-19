@@ -12,3 +12,6 @@ In no particular order:
 * Redo Dark Souls 2
 * Redo Dead Space 2
 * Redo Mirror's Edge
+* Strange Brigade
+* FF16
+* FF7 Remake
