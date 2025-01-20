@@ -15,3 +15,7 @@ In no particular order:
 * Strange Brigade
 * FF16
 * FF7 Remake
+* Ghost Runner
+* Ghost Runner II
+* Vanquish
+* Bayonetta
