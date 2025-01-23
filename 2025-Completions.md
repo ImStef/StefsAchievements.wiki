@@ -8,7 +8,8 @@
 5.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|RATSHAKER|1/10|39 minutes|2/10|Shaking the rat was funny. Then it wasn't.
 6.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Garden Story|2/10|9.4 hours|8/10
 7.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Finding Frankie|3/10|2 hours|5/10
-8.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|A Plague Tale: Innocence|3/10|11.5 hours|7/10|Too many buggy achievements.
+8.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|A Plague Tale: Innocence|3/10|11.5 hours|8/10|Too many buggy achievements.
+9.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Castle Crashers|4/10|11.5 hours|7/10
 
 ***
 
