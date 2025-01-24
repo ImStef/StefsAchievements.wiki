@@ -10,6 +10,7 @@
 7.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Finding Frankie|3/10|2 hours|5/10
 8.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|A Plague Tale: Innocence|3/10|11.5 hours|8/10|Too many buggy achievements.
 9.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Castle Crashers|4/10|15.6 hours|7/10
+10.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|DARK SOULS: REMASTERED|4/10|44 hours|10/10|Deleted my achievements and re-did them for fun.
 
 ***
 
