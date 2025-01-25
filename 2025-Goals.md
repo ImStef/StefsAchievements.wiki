@@ -19,3 +19,6 @@ In no particular order:
 * Ghost Runner II
 * Vanquish
 * Bayonetta
+* Hard Reset Redux
+* Shadow Warrior
+* Shadow Warrior 2
