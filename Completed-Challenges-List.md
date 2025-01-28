@@ -300,6 +300,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 🏆 [All Bosses (No Damage)](https://youtu.be/vsPjLeecMtI)
 
+&nbsp;
+
+### Strange Brigade
+
+🏆 Extreme Difficulty `3/9 Missions`
+
 ***
 
 # T
