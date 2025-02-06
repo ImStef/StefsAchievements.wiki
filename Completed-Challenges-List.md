@@ -304,7 +304,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Strange Brigade
 
-🏆 Extreme Difficulty `9/9 Missions`
+🏆🥊 Extreme Difficulty (Solo) `9/9 Missions`
 
 ***
 
