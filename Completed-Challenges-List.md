@@ -283,6 +283,11 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 &nbsp;
 
+### Shadow Warrior
+🏆 Heroic Difficulty `6/17 Chapters`
+
+&nbsp;
+
 ### Shelley Manor
 🏆 [All Achievements Playthrough](https://youtu.be/eT8XOOP1FcE)
 
@@ -304,7 +309,8 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Strange Brigade
 
-🏆🥊 Extreme Difficulty (Solo) `9/9 Missions`
+🏆🥊 Main Campaign - Extreme Difficulty (Solo) `9/9 Missions`
+🥊 Thrice Damned DLC - Extreme Difficulty (Solo) `3/3 Missions`
 
 ***
 
