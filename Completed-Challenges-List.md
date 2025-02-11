@@ -284,7 +284,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 &nbsp;
 
 ### Shadow Warrior
-🏆 Heroic Difficulty `11/17 Chapters`
+🏆 Heroic Difficulty `15/17 Chapters`
 
 &nbsp;
 
