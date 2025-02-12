@@ -20,5 +20,5 @@ In no particular order:
 * Vanquish
 * Bayonetta
 * Hard Reset Redux
-* Shadow Warrior
+* ~~Shadow Warrior~~
 * Shadow Warrior 2
