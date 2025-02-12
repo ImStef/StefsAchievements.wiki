@@ -13,6 +13,7 @@
 10.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Dark Souls: Remastered|4/10|NA|10/10|Deleted my achievements and re-did them for fun.
 11.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Turbo Dismount|2/10|NA|5/10|Deleted my achievements and re-did them for fun.
 12.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Strange Brigade|4.5/10|41.6 hours|9/10|
+13.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Shadow Warrior|6/10|31 hours|8/10|Fuck the buggy ass Zilla fight.
 
 ***
 
