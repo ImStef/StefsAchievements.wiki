@@ -309,9 +309,9 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Strange Brigade
 
-🏆🥊 Main Campaign - Extreme Difficulty (Solo) `9/9 Missions`
+🏆🥊 [Main Campaign - Extreme Difficulty (Solo)](https://www.youtube.com/playlist?list=PL378Brck2JIQBl1i-jWYliqRgMyOGYhEv) `9/9 Missions`
 
-🥊 Thrice Damned DLC - Extreme Difficulty (Solo) `3/3 Missions`
+🥊 [Thrice Damned DLC - Extreme Difficulty (Solo)](https://www.youtube.com/playlist?list=PL378Brck2JIQBl1i-jWYliqRgMyOGYhEv) `3/3 Missions`
 
 ***
 
