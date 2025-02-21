@@ -14,7 +14,7 @@
 11.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Turbo Dismount|2/10|13 hours|5/10|
 12.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Strange Brigade|4.5/10|41.6 hours|9/10|
 13.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Shadow Warrior|6/10|31 hours|8/10|Fuck the buggy ass Zilla fight.
-14.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|RATSHAKER (NEW IMPROVED FORMULA DIRECTOR'S CUT 5 BILLION SKINNED ALIVE DELUXE Update)|1/10||1/10|Playing the game once was bad enough.
+14.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|RATSHAKER (Director's Cut Update)|1/10||1/10|Playing the game once was bad enough.
 
 ***
 
