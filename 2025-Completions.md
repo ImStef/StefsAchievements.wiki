@@ -15,6 +15,7 @@
 12.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Strange Brigade|4.5/10|41.6 hours|9/10|
 13.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Shadow Warrior|6/10|31 hours|8/10|Fuck the buggy ass Zilla fight.
 14.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|RATSHAKER (Director's Cut Update)|1/10||1/10|Playing the game once was bad enough.
+15.|<img src="https://github.com/user-attachments/assets/4ed6a2f0-a418-4782-a67a-71f002c6b20f" width="24">|Tails of Iron|7/10|21 hours|3/10|Cute game, but Bloody Whiskers mode is an RNG/stunlock hellscape. I earned every achievement on that mode and hated it.
 
 ***
 
