@@ -322,6 +322,11 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 # T
 
+### Tails of Iron
+🏆🥊 All Bosses (Bloody Whisker Mode)
+
+&nbsp;
+
 ### The Greatest Penguin Heist of All Time
 🏆 [Research Station 35 Sec. Speedrun](https://youtu.be/FCxYsgfG7nw)
 
