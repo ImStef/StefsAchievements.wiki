@@ -48,7 +48,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # B
 
 ### Battleblock Theater
-🏆 Co-op Insane Mode `5/8 Chapters`
+🏆 Co-op Insane Mode `8/8 Chapters`
 
 &nbsp;
 
