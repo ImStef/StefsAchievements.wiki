@@ -8,7 +8,7 @@ In no particular order:
 * Lollipop Chainsaw
 * Sorry, We're Closed
 * Tormented Souls
-* Redo Dark Souls 1
+* ~~Redo Dark Souls 1~~
 * Redo Dark Souls 2
 * Redo Dead Space 2
 * Redo Mirror's Edge
@@ -21,4 +21,3 @@ In no particular order:
 * Bayonetta
 * Hard Reset Redux
 * ~~Shadow Warrior~~
-* Shadow Warrior 2
