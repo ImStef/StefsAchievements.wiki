@@ -48,6 +48,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 # B
 
 ### Battleblock Theater
+🏆 Solo Insane Mode `8/8 Chapters`
 🏆 Co-op Insane Mode `8/8 Chapters`
 
 &nbsp;
@@ -151,6 +152,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Gex 64: Enter the Gecko
 🏆 [All Bosses (No Damage)](https://youtu.be/rQmgLre-678)
+
+&nbsp;
+
+### Grand Theft Auto V
+
+🥊 Criminal Mastermind I Challenge
 
 &nbsp;
 
