@@ -21,3 +21,4 @@ In no particular order:
 * Bayonetta
 * Hard Reset Redux
 * ~~Shadow Warrior~~
+* Returnal
