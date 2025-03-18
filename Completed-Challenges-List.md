@@ -113,6 +113,12 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 &nbsp;
 
+### Doom 3: BFG Edition
+🏆 Nightmare Difficulty `8/27 Levels`
+
+
+&nbsp;
+
 ### Dr. Milo's Revenge
 🏆 [11 Min. Speedrun](https://youtu.be/7bgw4m5KqD4)
 
@@ -158,7 +164,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 
 ### Grand Theft Auto V
 
-🥊 Criminal Mastermind I Challenge
+🥊 Criminal Mastermind I Challenge `0/26 Missions (23 PB)`
 
 &nbsp;
 
