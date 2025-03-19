@@ -114,7 +114,7 @@ Videos for achievements and challenges I've done. This isn't everything, as I on
 &nbsp;
 
 ### Doom 3: BFG Edition
-🏆 Nightmare Difficulty `8/27 Levels`
+🏆 Nightmare Difficulty `14/27 Levels`
 
 
 &nbsp;
